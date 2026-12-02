@@ -43,7 +43,7 @@
   <img src="https://github-readme-stats-pi-seven-11.vercel.app/api/top-langs/?username=saul-granados&layout=compact&theme=dark&hide_border=true&langs_count=8&count_private=true" alt="Lenguajes más usados" />
   <br /><br />
   <!-- Tarjeta de Estadísticas Generales -->
-  <img src="https://github-readme-stats-bo0p20xqh-creative-art.vercel.app/api?username=saul-granados&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Estadísticas de GitHub" />
+  <img src="https://github-readme-stats-pi-seven-11.vercel.app/api?username=saul-granados&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Estadísticas de GitHub" />
 </p>
 
 ---
